@@ -1,0 +1,36 @@
+titulo,ficheiro_html,ficheiro_pdf,origem_docx
+1.1 Conceito de Avaliação,docs/1.1_Conceito_Avaliacao.html,pdf/1.1_Conceito_Avaliacao.pdf,1.1_Conceito_Avaliacao.docx
+"1.2 Diferença entre avaliar, medir e certificar",docs/1.2_avaliar_Medir_Certificar.html,pdf/1.2_avaliar_Medir_Certificar.pdf,1.2_avaliar_Medir_Certificar.docx
+"1.3 Finalidades: Diagnosticar, Regular, Verificar",docs/1.3_Finalidades.html,pdf/1.3_Finalidades.pdf,1.3_Finalidades.docx
+"1.4 Transparência, Equidade e Validez",docs/1.4_Transparencia_Eq_Validez.html,pdf/1.4_Transparencia_Eq_Validez.pdf,1.4_Transparencia_Eq_Validez.docx
+2.1.1 Identificação de conhecimentos prévios,docs/2.1.1_Conhecimentos_Previos.html,pdf/2.1.1_Conhecimentos_Previos.pdf,2.1.1_Conhecimentos_Previos.docx
+2.1.2 Mapeamento de lacunas e necessidades,docs/2.1.2_Mapeamento_Lacunas_Necessidades.html,pdf/2.1.2_Mapeamento_Lacunas_Necessidades.pdf,2.1.2_Mapeamento_Lacunas_Necessidades.docx
+2.2.1 Acompanhamento contínuo,docs/2.2.1_Acompanhamento_Continuo.html,pdf/2.2.1_Acompanhamento_Continuo.pdf,2.2.1_Acompanhamento_Continuo.docx
+2.2.2 Feedback em tempo real,docs/2.2.2_Feedback_TR.html,pdf/2.2.2_Feedback_TR.pdf,2.2.2_Feedback_TR.docx
+2.2.3 Regulação da aprendizagem,docs/2.2.3_Regulacao_Apr.html,pdf/2.2.3_Regulacao_Apr.pdf,2.2.3_Regulacao_Apr.docx
+2.3.1 Verificação de resultados finais,docs/2.3.1_Verificacao_Resultados_Finais.html,pdf/2.3.1_Verificacao_Resultados_Finais.pdf,2.3.1_Verificacao_Resultados_Finais.docx
+2.3.2 Classificação e certificação,docs/2.3.2_Classificacao_Certificacao.html,pdf/2.3.2_Classificacao_Certificacao.pdf,2.3.2_Classificacao_Certificacao.docx
+2.4.1 Aplicação em contexto real,docs/2.4.1_Aplicacao_Contexto_Real.html,pdf/2.4.1_Aplicacao_Contexto_Real.pdf,2.4.1_Aplicacao_Contexto_Real.docx
+2.4.2 Transferência da Formação,docs/2.4.2_Transferencia_Formacao.html,pdf/2.4.2_Transferencia_Formacao.pdf,2.4.2_Transferencia_Formacao.docx
+3.1.1 Sistemas de aprendizagem adaptativa,docs/3.1.1_Sist_Apr_Adaptativa.html,pdf/3.1.1_Sist_Apr_Adaptativa.pdf,3.1.1_Sist_Apr_Adaptativa.docx
+3.1.2 Criação rápida de questionários,docs/3.1.2_Criacao_Rap_Quest.html,pdf/3.1.2_Criacao_Rap_Quest.pdf,3.1.2_Criacao_Rap_Quest.docx
+3.1.3 Feedback imediato e individualizado,docs/3.1.3_Feedback_Imd_Ind.html,pdf/3.1.3_Feedback_Imd_Ind.pdf,3.1.3_Feedback_Imd_Ind.docx
+3.2.1 Avaliação invisível,docs/3.2.1_Aval_Invisivel.html,pdf/3.2.1_Aval_Invisivel.pdf,3.2.1_Aval_Invisivel.docx
+3.2.2 Processamento de linguagem natural,docs/3.2.2_Processamento_Linguagem_Natural.html,pdf/3.2.2_Processamento_Linguagem_Natural.pdf,3.2.2_Processamento_Linguagem_Natural.docx
+3.2.3 Análise de dados e dashboards,docs/3.2.3_Analise_Dados_e_Dashboards.html,pdf/3.2.3_Analise_Dados_e_Dashboards.pdf,3.2.3_Analise_Dados_e_Dashboards.docx
+3.2.4 Metacognição e autorregulação,docs/3.2.4_Metacognicao_e_Autorregulacao.html,pdf/3.2.4_Metacognicao_e_Autorregulacao.pdf,3.2.4_Metacognicao_e_Autorregulacao.docx
+3.3.1 Correção automatizada de testes,docs/3.3.1_Correcao_Automatizada_Testes.html,pdf/3.3.1_Correcao_Automatizada_Testes.pdf,3.3.1_Correcao_Automatizada_Testes.docx
+3.3.2 Agrupamento inteligente de respostas,docs/3.3.2_Agrupamento_Inteligente_Respostas.html,pdf/3.3.2_Agrupamento_Inteligente_Respostas.pdf,3.3.2_Agrupamento_Inteligente_Respostas.docx
+3.3.3 Aplicação consistente de rubricas,docs/3.3.3_Aplicacao_Consistente_Rubricas.html,pdf/3.3.3_Aplicacao_Consistente_Rubricas.pdf,3.3.3_Aplicacao_Consistente_Rubricas.docx
+4.1 Edcafe AI,docs/4.1_Edcafe_AI.html,pdf/4.1_Edcafe_AI.pdf,4.1_Edcafe_AI.docx
+4.2 Gradescope,docs/4.2_Gradescope.html,pdf/4.2_Gradescope.pdf,4.2_Gradescope.docx
+4.3 Formative,docs/4.3_Formative.html,pdf/4.3_Formative.pdf,4.3_Formative.docx
+4.4 Century Tech,docs/4.4_Century_Tech.html,pdf/4.4_Century_Tech.pdf,4.4_Century_Tech.docx
+4.5 Cognii,docs/4.5_Cognii.html,pdf/4.5_Cognii.pdf,4.5_Cognii.docx
+5.1.1 Enviesamento algorítmico (Bias),docs/5.1.1_Enviesamento_Algoritmico.html,pdf/5.1.1_Enviesamento_Algoritmico.pdf,5.1.1_Enviesamento_Algoritmico.docx
+5.1.2 Privacidade e proteção de dados,docs/5.1.2_Privacidade_Protecao_Dados.html,pdf/5.1.2_Privacidade_Protecao_Dados.pdf,5.1.2_Privacidade_Protecao_Dados.docx
+5.1.3 Alucinações e erros factuais,docs/5.1.3_Alucinacoes_Erros_Factuais.html,pdf/5.1.3_Alucinacoes_Erros_Factuais.pdf,5.1.3_Alucinacoes_Erros_Factuais.docx
+5.2.1 Educador no circuito,docs/5.2.1_Educador_no_Circuito.html,pdf/5.2.1_Educador_no_Circuito.pdf,5.2.1_Educador_no_Circuito.docx
+5.2.2 Validação pedagógica dos outputs,docs/5.2.2_Validacao_Pedagogica_Outputs.html,pdf/5.2.2_Validacao_Pedagogica_Outputs.pdf,5.2.2_Validacao_Pedagogica_Outputs.docx
+5.2.3 Promoção de avaliações autênticas,docs/5.2.3_Promocao_de_Avaliacoes_Autenticas.html,pdf/5.2.3_Promocao_de_Avaliacoes_Autenticas.pdf,5.2.3_Promocao_de_Avaliacoes_Autenticas.docx
+5.2.4 Matriz de agência humana,docs/5.2.4_Matriz_de_Agencia_Humana.html,pdf/5.2.4_Matriz_de_Agencia_Humana.pdf,5.2.4_Matriz_de_Agencia_Humana.docx
